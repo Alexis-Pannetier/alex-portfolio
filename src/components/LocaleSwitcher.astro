@@ -39,8 +39,8 @@ const getLocaleLabelKey = (item: Lang) => {
 				href={buildHref(item)}
 				class:list={{
 					"px-2 py-1 rounded-md transition-colors": true,
-					"bg-primary-light text-n900 dark:bg-primary-dark dark:text-n900": locale === item,
-					"text-n600 hover:text-n900 dark:text-n200 dark:hover:text-white": locale !== item,
+					"bg-primary-dark text-n900": locale === item,
+					"text-n200 hover:text-white": locale !== item,
 				}}
 			>
 				{t(getLocaleLabelKey(item))}
