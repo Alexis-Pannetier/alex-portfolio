@@ -20,7 +20,7 @@ export default function CustomSkill({ name, description, iconKey, nameItalic }: 
       )}
       <h3 className={`text-sm font-bold ${nameItalic ? "italic" : ""}`}>{name}</h3>
       <p
-      className="text-n700 dark:text-n200 text-sm"
+      className="text-n200 text-sm"
       dangerouslySetInnerHTML={{ __html: description }}
       />
     </div>
