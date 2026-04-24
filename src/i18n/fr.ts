@@ -8,9 +8,6 @@ export const fr = {
 			projects: "Projets",
 			blog: "Blog",
 		},
-		navbar: {
-			openMenu: "Ouvrir le menu principal",
-		},
 		footer: {
 			madeWith: "Fait avec",
 			by: "par",
@@ -82,7 +79,8 @@ export const fr = {
 		},
 		"404": {
 			title: "404 Introuvable |",
-			description: "La page que vous recherchez est introuvable. Vérifiez l'URL ou revenez à l'accueil.",
+			description:
+				"La page que vous recherchez est introuvable. Vérifiez l'URL ou revenez à l'accueil.",
 			heading: "Page introuvable",
 			back: "Retour à l'accueil",
 			backAria: "retour à l'accueil",
@@ -147,7 +145,8 @@ export const fr = {
 			{
 				name: "English",
 				level: "Professionnel",
-				description: "Utilisation quotidienne en contexte technique et projet.",
+				description:
+					"Utilisation quotidienne en contexte technique et projet.",
 				show: true,
 			},
 		],
@@ -186,22 +185,26 @@ export const fr = {
 				skills: [
 					{
 						name: "Cinéma / Séries",
-						description: "Intérêt pour l'art de la narration, la mise en scène et les univers créatifs.",
+						description:
+							"Intérêt pour l'art de la narration, la mise en scène et les univers créatifs.",
 						icon: "movie",
 					},
 					{
 						name: "Jeux de société",
-						description: "Esprit de stratégie, collaboration et plaisir du jeu en groupe.",
+						description:
+							"Esprit de stratégie, collaboration et plaisir du jeu en groupe.",
 						icon: "tabletop",
 					},
 					{
 						name: "Nouvelles technologies",
-						description: "Curiosité permanente sur les outils, frameworks et pratiques émergentes.",
+						description:
+							"Curiosité permanente sur les outils, frameworks et pratiques émergentes.",
 						icon: "tech",
 					},
 					{
 						name: "Vélo",
-						description: "Équilibre personnel, dépassement et régularité.",
+						description:
+							"Équilibre personnel, dépassement et régularité.",
 						icon: "bike",
 					},
 				],
@@ -212,32 +215,38 @@ export const fr = {
 				skills: [
 					{
 						name: "Curieux",
-						description: "Toujours en veille pour apprendre et faire évoluer les pratiques d'équipe.",
+						description:
+							"Toujours en veille pour apprendre et faire évoluer les pratiques d'équipe.",
 						icon: "eyes",
 					},
 					{
 						name: "Force de proposition",
-						description: "Capacité à proposer des pistes d'amélioration pragmatiques et utiles.",
+						description:
+							"Capacité à proposer des pistes d'amélioration pragmatiques et utiles.",
 						icon: "idea",
 					},
 					{
 						name: "Organisé",
-						description: "Structuration claire des tâches, des priorités et de la communication.",
+						description:
+							"Structuration claire des tâches, des priorités et de la communication.",
 						icon: "organisation",
 					},
 					{
 						name: "Passionné",
-						description: "Engagement dans la qualité du produit et l'expérience utilisateur.",
+						description:
+							"Engagement dans la qualité du produit et l'expérience utilisateur.",
 						icon: "smile",
 					},
 					{
 						name: "Documentation",
-						description: "Transmission des connaissances via guides, schémas et onboarding.",
+						description:
+							"Transmission des connaissances via guides, schémas et onboarding.",
 						icon: "documentation",
 					},
 					{
 						name: "Qualité de code",
-						description: "Application des bonnes pratiques pour un code durable et maintenable.",
+						description:
+							"Application des bonnes pratiques pour un code durable et maintenable.",
 						icon: "quality",
 					},
 				],
@@ -250,7 +259,8 @@ export const fr = {
 				endDate: "2022-06-30",
 				school: "MyDigitalSchool",
 				location: "France",
-				description: "Formation en alternance orientée développement web fullstack.",
+				description:
+					"Formation en alternance orientée développement web fullstack.",
 				detail: {
 					title: "Titre RNCP : Concepteur Développeur d'Application",
 					label: "Concepteur Développeur d'Application",
@@ -266,7 +276,8 @@ export const fr = {
 				endDate: "2019-06-30",
 				school: "IMIE",
 				location: "France",
-				description: "Parcours en alternance axé sur la conception et le développement logiciel.",
+				description:
+					"Parcours en alternance axé sur la conception et le développement logiciel.",
 				detail: {
 					title: "Parcours alternance développeur logiciel",
 					label: "Développeur logiciel",
@@ -283,7 +294,8 @@ export const fr = {
 				startDate: "2022-01-01",
 				company: "Extia",
 				location: "France",
-				description: "Prestations de services en développement fullstack chez plusieurs clients.",
+				description:
+					"Prestations de services en développement fullstack chez plusieurs clients.",
 				website: "https://www.extia.fr/",
 				currentJob: true,
 			},
@@ -293,7 +305,8 @@ export const fr = {
 				endDate: "2025-12-31",
 				company: "Lacroix",
 				location: "France",
-				description: "Mission de 12 mois orientée modernisation applicative et fiabilisation des pratiques.",
+				description:
+					"Mission de 12 mois orientée modernisation applicative et fiabilisation des pratiques.",
 				goals: [
 					"Migration PHP 7.4 vers 8.3.",
 					"Migration Symfony 3 vers 7.",
@@ -310,7 +323,8 @@ export const fr = {
 				endDate: "2024-07-31",
 				company: "Onestaff",
 				location: "France",
-				description: "Mission de 6 mois en maintenance et évolution d'applications web.",
+				description:
+					"Mission de 6 mois en maintenance et évolution d'applications web.",
 				goals: [
 					"Maintenance de projets PHP existants.",
 					"Refonte d'une application front en React.",
@@ -325,7 +339,8 @@ export const fr = {
 				endDate: "2024-01-31",
 				company: "Bouygues Telecom",
 				location: "France",
-				description: "Mission de 13 mois autour du développement fullstack et de la maintenance applicative.",
+				description:
+					"Mission de 13 mois autour du développement fullstack et de la maintenance applicative.",
 				goals: [
 					"Développement fullstack sur des fonctionnalités métier.",
 					"Maintenance et amélioration continue de l'existant.",
@@ -340,7 +355,8 @@ export const fr = {
 				endDate: "2022-12-31",
 				company: "Salaun Holidays",
 				location: "France",
-				description: "Mission de 11 mois orientée backend Laravel et qualité logicielle.",
+				description:
+					"Mission de 11 mois orientée backend Laravel et qualité logicielle.",
 				goals: [
 					"Développement et maintenance de fonctionnalités en Laravel.",
 					"Création de tests Dusk pour fiabiliser les parcours critiques.",
@@ -355,7 +371,8 @@ export const fr = {
 				endDate: "2022-11-30",
 				company: "ADB Dev",
 				location: "France",
-				description: "Alternance de 3 ans en développement fullstack, principalement en Laravel et React.",
+				description:
+					"Alternance de 3 ans en développement fullstack, principalement en Laravel et React.",
 				goals: [
 					"Création d'une application CRM en React.",
 					"Développement de fonctionnalités en Laravel.",

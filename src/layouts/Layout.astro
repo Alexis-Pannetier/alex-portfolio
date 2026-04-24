@@ -7,7 +7,6 @@ import "@/styles/globals.css";
 import { getSiteConfig } from "@/config";
 import Footer from "../components/Footer.astro";
 import LocaleSwitcher from "../components/LocaleSwitcher.astro";
-import Navbar from "../components/Navbar.astro";
 
 interface Props {
 	title?: string;
@@ -68,12 +67,10 @@ const {
 		class="bg-dark-theme antialiased text-light-theme w-full h-screen flex flex-col"
 	>
 		<!-- <Navbar/> -->
-    <nav
-      class="container pt-4 flex items-center justify-end gap-2 text-sm"
-    >
-      <LocaleSwitcher />
-    </nav>
-    <main class="container py-12 flex gap-8 flex-col" role="main" id="top">
+		<nav class="container pt-4 flex items-center justify-end gap-2 text-sm">
+			<LocaleSwitcher />
+		</nav>
+		<main class="container py-12 flex gap-8 flex-col" role="main" id="top">
 			<slot />
 		</main>
 		<Footer />

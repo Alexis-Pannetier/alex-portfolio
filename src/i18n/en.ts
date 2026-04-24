@@ -8,9 +8,6 @@ export const en = {
 			projects: "Projects",
 			blog: "Blog",
 		},
-		navbar: {
-			openMenu: "Open main menu",
-		},
 		footer: {
 			madeWith: "Made with",
 			by: "by",
