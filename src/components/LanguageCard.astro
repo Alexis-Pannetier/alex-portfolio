@@ -12,8 +12,10 @@ interface Props {
 const { name, level, description } = Astro.props;
 
 const icons: Record<string, any> = {
-	Français: FrenchIcon,
+	Anglais: EnglishIcon,
 	English: EnglishIcon,
+	Français: FrenchIcon,
+	French: FrenchIcon,
 };
 
 const Icon = icons[name];

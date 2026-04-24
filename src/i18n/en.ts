@@ -28,7 +28,7 @@ export const en = {
 				skills: "Skills",
 			},
 			switch: {
-				fr: "Français",
+				fr: "French",
 				en: "English",
 			},
 			typewriterPrefix: "Developer",
@@ -82,7 +82,8 @@ export const en = {
 		},
 		"404": {
 			title: "404 Not Found |",
-			description: "The page you are looking for cannot be found. Check the URL or go back home.",
+			description:
+				"The page you are looking for cannot be found. Check the URL or go back home.",
 			heading: "Page not found",
 			back: "Back to home",
 			backAria: "back to home",
@@ -186,22 +187,26 @@ export const en = {
 				skills: [
 					{
 						name: "Cinema / Series",
-						description: "Interest in storytelling, staging, and creative worlds.",
+						description:
+							"Interest in storytelling, staging, and creative worlds.",
 						icon: "movie",
 					},
 					{
 						name: "Board games",
-						description: "Strategy mindset, collaboration, and joy of group play.",
+						description:
+							"Strategy mindset, collaboration, and joy of group play.",
 						icon: "tabletop",
 					},
 					{
 						name: "New technologies",
-						description: "Continuous curiosity for tools, frameworks, and emerging practices.",
+						description:
+							"Continuous curiosity for tools, frameworks, and emerging practices.",
 						icon: "tech",
 					},
 					{
 						name: "Cycling",
-						description: "Personal balance, self-improvement, and consistency.",
+						description:
+							"Personal balance, self-improvement, and consistency.",
 						icon: "bike",
 					},
 				],
@@ -212,32 +217,38 @@ export const en = {
 				skills: [
 					{
 						name: "Curious",
-						description: "Always learning and helping evolve team practices.",
+						description:
+							"Always learning and helping evolve team practices.",
 						icon: "eyes",
 					},
 					{
 						name: "Proactive",
-						description: "Ability to propose practical and useful improvements.",
+						description:
+							"Ability to propose practical and useful improvements.",
 						icon: "idea",
 					},
 					{
 						name: "Organized",
-						description: "Clear structure for tasks, priorities, and communication.",
+						description:
+							"Clear structure for tasks, priorities, and communication.",
 						icon: "organisation",
 					},
 					{
 						name: "Passionate",
-						description: "Committed to product quality and user experience.",
+						description:
+							"Committed to product quality and user experience.",
 						icon: "smile",
 					},
 					{
 						name: "Documentation",
-						description: "Knowledge sharing through guides, diagrams, and onboarding.",
+						description:
+							"Knowledge sharing through guides, diagrams, and onboarding.",
 						icon: "documentation",
 					},
 					{
 						name: "Code quality",
-						description: "Applying best practices for durable and maintainable code.",
+						description:
+							"Applying best practices for durable and maintainable code.",
 						icon: "quality",
 					},
 				],
@@ -250,7 +261,8 @@ export const en = {
 				endDate: "2022-06-30",
 				school: "MyDigitalSchool",
 				location: "France",
-				description: "Work-study program focused on fullstack web development.",
+				description:
+					"Work-study program focused on fullstack web development.",
 				detail: {
 					title: "RNCP Certification: Application Designer Developer",
 					label: "Application Designer Developer",
@@ -266,7 +278,8 @@ export const en = {
 				endDate: "2019-06-30",
 				school: "IMIE",
 				location: "France",
-				description: "Work-study track focused on software design and development.",
+				description:
+					"Work-study track focused on software design and development.",
 				detail: {
 					title: "Software developer work-study track",
 					label: "Software developer",
@@ -283,7 +296,8 @@ export const en = {
 				startDate: "2022-01-01",
 				company: "Extia",
 				location: "France",
-				description: "Fullstack software consulting services for multiple clients.",
+				description:
+					"Fullstack software consulting services for multiple clients.",
 				website: "https://www.extia.fr/",
 				currentJob: true,
 			},
@@ -293,7 +307,8 @@ export const en = {
 				endDate: "2025-12-31",
 				company: "Lacroix",
 				location: "France",
-				description: "12-month mission focused on application modernization and engineering reliability.",
+				description:
+					"12-month mission focused on application modernization and engineering reliability.",
 				goals: [
 					"Migrated PHP from 7.4 to 8.3.",
 					"Migrated Symfony from 3 to 7.",
@@ -310,7 +325,8 @@ export const en = {
 				endDate: "2024-07-31",
 				company: "Onestaff",
 				location: "France",
-				description: "6-month mission for maintenance and evolution of web applications.",
+				description:
+					"6-month mission for maintenance and evolution of web applications.",
 				goals: [
 					"Maintained existing PHP projects.",
 					"Rebuilt a front-end application in React.",
@@ -325,7 +341,8 @@ export const en = {
 				endDate: "2024-01-31",
 				company: "Bouygues Telecom",
 				location: "France",
-				description: "13-month mission focused on fullstack development and application maintenance.",
+				description:
+					"13-month mission focused on fullstack development and application maintenance.",
 				goals: [
 					"Built fullstack business features.",
 					"Maintained and continuously improved legacy applications.",
@@ -340,7 +357,8 @@ export const en = {
 				endDate: "2022-12-31",
 				company: "Salaun Holidays",
 				location: "France",
-				description: "11-month mission focused on Laravel backend and software quality.",
+				description:
+					"11-month mission focused on Laravel backend and software quality.",
 				goals: [
 					"Developed and maintained Laravel features.",
 					"Created Dusk tests to secure critical user journeys.",
@@ -355,7 +373,8 @@ export const en = {
 				endDate: "2022-11-30",
 				company: "ADB Dev",
 				location: "France",
-				description: "3-year apprenticeship in fullstack development, mainly Laravel and React.",
+				description:
+					"3-year apprenticeship in fullstack development, mainly Laravel and React.",
 				goals: [
 					"Built a CRM application in React.",
 					"Developed features in Laravel.",
