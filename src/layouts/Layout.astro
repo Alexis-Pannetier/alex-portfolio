@@ -20,6 +20,9 @@ interface Props {
 
 const lang = getLangFromUrl(Astro.url);
 const site = getSiteConfig(lang);
+const siteBaseUrl = new URL(
+	site.website.endsWith("/") ? site.website : `${site.website}/`,
+);
 
 const {
 	title = site.title,
@@ -27,9 +30,21 @@ const {
 	tags = site.tags,
 	author = site.author,
 	scrollSmooth,
-	canonicalURL = new URL(Astro.url.pathname, Astro.site).href,
+	canonicalURL = new URL(Astro.url.pathname, siteBaseUrl).href,
 	imageOg = site.ogImage,
 } = Astro.props;
+
+const toAbsoluteSiteUrl = (pathOrUrl: string) =>
+	pathOrUrl.startsWith("http://") || pathOrUrl.startsWith("https://")
+		? pathOrUrl
+		: new URL(pathOrUrl, siteBaseUrl).href;
+
+const socialImageUrl = toAbsoluteSiteUrl(imageOg);
+const sitemapUrl = toAbsoluteSiteUrl("/sitemap-index.xml");
+const favicon = toAbsoluteSiteUrl(site.favicon);
+const favicon64Url = toAbsoluteSiteUrl(site.favicon_64);
+const favicon128Url = toAbsoluteSiteUrl(site.favicon_128);
+const favicon256Url = toAbsoluteSiteUrl(site.favicon_256);
 ---
 
 <!doctype html>
@@ -44,21 +59,24 @@ const {
 		<meta name="description" content={description} />
 		<meta name="keywords" content={tags.join(", ")} />
 		<meta name="author" content={author} />
-		<link rel="sitemap" href="/sitemap-index.xml" />
-		<link rel="icon" href={site.favicon} />
+		<link rel="sitemap" href={sitemapUrl} />
+		<link rel="icon" href={favicon} />
+		<link rel="icon" href={favicon64Url} sizes="64x64" />
+		<link rel="icon" href={favicon128Url} sizes="128x128" />
+		<link rel="icon" href={favicon256Url} sizes="256x256" />
 		<link rel="canonical" href={canonicalURL} />
 
 		<!-- Open Graph / Facebook -->
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
 		<meta property="og:url" content={canonicalURL} />
-		<meta property="og:image" content={imageOg} />
+		<meta property="og:image" content={socialImageUrl} />
 		<!-- Twitter -->
-		<meta property="twitter:card" content="summary_large_image" />
-		<meta property="twitter:url" content={canonicalURL} />
-		<meta property="twitter:title" content={title} />
-		<meta property="twitter:description" content={description} />
-		<meta property="twitter:image" content={imageOg} />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:url" content={canonicalURL} />
+		<meta name="twitter:title" content={title} />
+		<meta name="twitter:description" content={description} />
+		<meta name="twitter:image" content={socialImageUrl} />
 
 		<title>{title}</title>
 		<ClientRouter />

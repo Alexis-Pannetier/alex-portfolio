@@ -7,11 +7,16 @@ export const COLORS = {
 };
 
 const siteBase = {
-	website: "https://alexis-pannetier.netlify.app/",
-	ogImage: "/og-image.jpg",
+	website: import.meta.env.DEV
+		? "http://localhost:4321"
+		: "https://alexis-pannetier.netlify.app",
+	ogImage: "/og-image-1200x630.jpg",
 	logo: "logo",
 	logoText: "AP",
 	favicon: "/favicon.ico",
+	favicon_64: "/logo-64x64.png",
+	favicon_128: "/logo-128x128.png",
+	favicon_256: "/logo-256x256.png",
 	repository: "https://github.com/Alexis-Pannetier/alex-portfolio",
 	author: "Alexis Pannetier",
 	profile: "https://www.linkedin.com/in/alexis-pannetier/",

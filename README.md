@@ -4,8 +4,9 @@ Is a free and open-source portfolio template built with Astro. It's a great star
 portfolio site.
 
 This project leverages **Astro v5**, incorporating the latest features that Astro has to offer.
+
 <p  style="text-align: center;">
-  <img style="display: block; margin: 0 auto;" alt="Resume Cover preview" src="https://raw.githubusercontent.com/Alexis-Pannetier/alex-portfolio/refs/heads/main/public/og-image.jpg"/>
+  <img style="display: block; margin: 0 auto;" alt="Resume Cover preview" src="https://raw.githubusercontent.com/Alexis-Pannetier/alex-portfolio/refs/heads/main/public/og-image-2400x1260.jpg"/>
 </p>
 
 ## 🔥 Live
@@ -13,6 +14,7 @@ This project leverages **Astro v5**, incorporating the latest features that Astr
 - [Live](https://alexis-pannetier.netlify.app/)
 
 ### Features
+
 **Now upgraded to Astro v5**: the latest release of Astro.
 
 - **Astro v5**: Utilizes the latest features of Astro for a fast and optimized static site.
@@ -72,7 +74,7 @@ This will start the Astro development server. Open a browser and visit `http://l
 ## Project Structure
 
 | File/Folder      | Description                                                                                    |
-|------------------|------------------------------------------------------------------------------------------------|
+| ---------------- | ---------------------------------------------------------------------------------------------- |
 | `src/assets`     | Contains images and other assets used in the project.                                          |
 | `src/components` | Contains React components used in the project.                                                 |
 | `src/content`    | Contains the content for the site, such as projects, experiences, and educational information. |
@@ -84,7 +86,6 @@ This will start the Astro development server. Open a browser and visit `http://l
 | `src/config.ts`  | Contains configurations for the site.                                                          |
 | `src/lib`        | Contains utility functions used in the project.                                                |
 | `public`         | Contains static files such as images, favicons, and other assets.                              |
-
 
 ## Configuration
 
@@ -106,7 +107,7 @@ Those sections are arrays of objects that contain the following properties:
 table explaining the properties of each object:
 
 | Property    | Type   | Description                                            |
-|-------------|--------|--------------------------------------------------------|
+| ----------- | ------ | ------------------------------------------------------ |
 | website     | string | The URL of your site.                                  |
 | title       | string | The title of your site.                                |
 | description | string | A brief description of your site.                      |
@@ -125,7 +126,7 @@ table explaining the properties of each object:
 table explaining the properties of each object:
 
 | Property     | Type   | Description                                                             |
-|--------------|--------|-------------------------------------------------------------------------|
+| ------------ | ------ | ----------------------------------------------------------------------- |
 | name         | string | Your name.                                                              |
 | profession   | string | Your profession.                                                        |
 | profileImage | string | The image used for your profile.                                        |
@@ -152,22 +153,21 @@ And also the Meta Tags in the Head of the HTML should be working correctly.
 
 ## Add your projects, experiences, and educational information
 
-
 ### Projects (as a Content Collection)
 
 For projects, we are going to use the `src/content/projects` directory. Each project is a separate `.mdx` or `.md` file in this
 directory. The file should have the following structure:
 
-| Property   | Type     | Description                                                                                   |
-|------------|----------|-----------------------------------------------------------------------------------------------|
-| title      | string   | The title of the project.                                                                     |
-| summary    | string   | A brief description of the project.                                                           |
-| tags       | string[] | An array of tags related to the project.                                                      |
-| startDate  | Date     | The start date of the project.                                                                |
-| endDate    | Date     | The end date of the project.                                                                  |
-| url        | string   | The URL of the project to show a demo or more information.                                    |
-| cover      | string   | An image to show in the project card.                                                         |
-| ogImage    | string   | An image to show when sharing the project on social media.                                    |                                    |
+| Property  | Type     | Description                                                |
+| --------- | -------- | ---------------------------------------------------------- | --- |
+| title     | string   | The title of the project.                                  |
+| summary   | string   | A brief description of the project.                        |
+| tags      | string[] | An array of tags related to the project.                   |
+| startDate | Date     | The start date of the project.                             |
+| endDate   | Date     | The end date of the project.                               |
+| url       | string   | The URL of the project to show a demo or more information. |
+| cover     | string   | An image to show in the project card.                      |
+| ogImage   | string   | An image to show when sharing the project on social media. |     |
 
 ### Jobs (as array of objects file)
 
@@ -179,7 +179,7 @@ held.
 table explaining the properties of each object:
 
 | Property    | Type     | Description                                                           |
-|-------------|----------|-----------------------------------------------------------------------|
+| ----------- | -------- | --------------------------------------------------------------------- |
 | title       | string   | The title of the job.                                                 |
 | startDate   | Date     | The start date of the job.                                            |
 | endDate     | Date     | The end date of the job.                                              |
@@ -198,7 +198,7 @@ Holds the details regarding your educational background.
 table explaining the properties of each object:
 
 | Property    | Type    | Description                                                               |
-|-------------|---------|---------------------------------------------------------------------------|
+| ----------- | ------- | ------------------------------------------------------------------------- |
 | title       | string  | The title of the degree or course.                                        |
 | startDate   | Date    | The start date of the degree or course.                                   |
 | endDate     | Date    | The end date of the degree or course.                                     |
@@ -206,7 +206,6 @@ table explaining the properties of each object:
 | location    | string  | The location of the school or university.                                 |
 | description | string  | A brief description of the degree or course.                              |
 | currentUni  | boolean | A boolean value to indicate if you are currently studying in this school. |
-
 
 ### Hard Skills (as array of objects file)
 
@@ -227,7 +226,7 @@ typically exports an array of objects or strings that are consumed by various co
 
 ---
 
-## Customization and  Styling
+## Customization and Styling
 
 Styles can be customized in the `tailwind.config.js` file
 and add your custom styles in the `src/styles/globals.css`.
@@ -248,19 +247,19 @@ Or follow the steps below:
     npm run build
     ```
 
-   This will generate the static files in the `dist` directory.
+    This will generate the static files in the `dist` directory.
 
 2. **FTP Deployment:**
 
-   Upload the contents of the `dist` directory to your web server using FTP.
+    Upload the contents of the `dist` directory to your web server using FTP.
 
 3. **Vercel Deployment:**
 
-   Follow the steps on the [Vercel website](https://vercel.com/docs) to deploy your Astro project.
+    Follow the steps on the [Vercel website](https://vercel.com/docs) to deploy your Astro project.
 
 4. **GitHub Pages Deployment:**
 
-   You can also deploy to GitHub Pages by pushing the `dist` folder to the `gh-pages` branch of your repository.
+    You can also deploy to GitHub Pages by pushing the `dist` folder to the `gh-pages` branch of your repository.
 
 ## Good Practices
 
