@@ -5,6 +5,8 @@ import { getLangFromUrl } from "@/i18n/utils";
 import "@/styles/globals.css";
 
 import { getSiteConfig } from "@/config";
+import GtmBody from "@/components/analytics/GtmBody.astro";
+import GtmHead from "@/components/analytics/GtmHead.astro";
 import Footer from "../components/Footer.astro";
 import LocaleSwitcher from "../components/LocaleSwitcher.astro";
 
@@ -50,6 +52,8 @@ const favicon256Url = toAbsoluteSiteUrl(site.favicon_256);
 <!doctype html>
 <html lang={lang} class={cn({ "scroll-smooth": scrollSmooth })}>
 	<head>
+		<GtmHead />
+
 		<meta name="msapplication-TileColor" content="#000000" />
 		<meta name="viewport" content="width=device-width" />
 		<meta charset="UTF-8" />
@@ -84,6 +88,7 @@ const favicon256Url = toAbsoluteSiteUrl(site.favicon_256);
 	<body
 		class="bg-dark-theme antialiased text-light-theme w-full h-screen flex flex-col"
 	>
+		<GtmBody />
 		<!-- <Navbar/> -->
 		<nav class="container pt-4 flex items-center justify-end gap-2 text-sm">
 			<LocaleSwitcher />

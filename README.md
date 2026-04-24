@@ -63,7 +63,16 @@ Follow these steps to set up the project locally.
     npm install
     ```
 
-3. **Start the development server:**
+3. **Copy .env file**
+
+    ```sh
+    cp .env.example .env
+    ```
+
+    - Then fill variables
+      (Google analytics not used in dev mode)
+
+4. **Start the development server:**
 
     ```sh
     npm run dev
